@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda Umbra — Galería</title>
+  <link rel="icon" href="./assets/favicon.jpeg" type="image/png">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  
+  <nav class="barra contenedor">
+    <div class="marca">
+      <div class="logo">
+        <img src="./assets/umbra-logo.jpeg" alt="Logo de la marca Umbra">
+      </div>
+      
+    </div>
+    <div class="acciones">
+      <button id="btn-carrito" class="btn">
+        Carrito (<span id="contador-carrito">0</span>)
+      </button>
+    </div>
+  </nav> 
+  <main class="contenedor">
+    <section class="seccion">
+      <h2>UMBRA</h2>
+      <div id="galeria" class="grilla">
+        
+        <div class="card">
+          <img src="./assets/umbra-remera.png" alt="Remera Umbra">
+          <h3>Remera Umbra</h3>
+          <p>$10000</p>
+          <button class="btn-principal" data-id="1">Agregar</button>
+        </div>
+        <div class="card">
+          <img src="./assets/umbra-buzo.png" alt="Buzo Umbra">
+          <h3>Buzo Umbra</h3>
+          <p>$30000</p>
+          <button class="btn-principal" data-id="2">Agregar</button>
+        </div>
+
+        
+        <div class="card">
+          <img src="./assets/umbra-taza.png" alt="Taza Umbra">
+          <h3>Taza Umbra</h3>
+          <p>$2500</p>
+          <button class="btn-principal" data-id="3">Agregar</button>
+        </div>
+        <div class="card">
+          <img src="./assets/umbra-llavero.png" alt="Llavero Umbra">
+          <h3>Llavero Umbra</h3>
+          <p>$1500</p>
+          <button class="btn-principal" data-id="4">Agregar</button>
+        </div>
+
+   
+    <section id="seccion-carrito" class="seccion" hidden>
+      <h3>Carrito</h3>
+      <div id="lista-carrito" class="lista-carrito"></div>
+      <div class="acciones-carrito">
+        <div class="total">Total: <span id="total-carrito">0</span> ARS</div>
+        <div class="botones-carrito">
+          <button id="btn-vaciar" class="btn-secundario">Vaciar</button>
+          <button id="btn-comprar" class="btn-principal">Finalizar</button>
+        </div>
+        <div id="msg-compra" class="mensaje"></div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="contenedor pie">
+    <p>© Umbra — Entregable 2</p>
+  </footer>
+
+  
+  <script src="./js/main.js"></script>
+</body>
+</html>

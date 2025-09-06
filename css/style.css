@@ -1,0 +1,160 @@
+:root {
+  --color-principal: #6c5ce7;
+  --color-secundario: #00d1ff;
+  --color-texto: #e8e9f0;
+  --fondo: #0b0c10;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--color-texto);
+}
+
+.contenedor {
+  width: min(1100px, 94vw);
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 5px 10px 5px 10px;
+  border-radius: 10px;
+}
+
+.logo {
+  width: 20px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.logo img {
+  width: 80px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.seccion {
+  margin: 25px 0;
+}
+
+.seccion h2 {
+  text-align: center;
+  text-decoration: underline;
+}
+
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #0f1113;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.btn {
+  padding: 10px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+}
+
+.btn-principal {
+  padding: 10px;
+  border-radius: 9px;
+  background: aliceblue;
+  font-weight: 750;
+  color: black;
+  cursor: pointer;
+}
+
+.btn-principal:hover {
+  background-color: #0b0c10;
+  color: red;
+}
+
+.btn-secundario {
+  padding: 10px;
+  background: transparent;
+  color: var(--color-texto);
+  cursor: pointer;
+}
+
+.btn-secundario:hover {
+  background-color: #e8e9f0;
+  color: #0f1113;
+  font-weight: 700;
+}
+
+.lista-carrito .item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.total {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.botones-carrito {
+  display: flex;
+  gap: 10px;
+}
+
+.mensaje {
+  color: var(--color-texto);
+  margin-top: 6px;
+  font-size: 1rem;
+}
+
+.pie {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
